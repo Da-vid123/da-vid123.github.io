@@ -1,2 +1,1 @@
-# ethanmaiolo.github.io
-My game Programming Portfolio
+Open index.html after extracting the ZIP. All five pages share the flat navy theme in css/reference.css. Project images and descriptions, resume information and contact links are placeholders; replace before publishing. Add your resume PDF at assets/ethan-resume.pdf.
